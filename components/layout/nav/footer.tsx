@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { CarvedRule } from '@/components/ui/carved-rule';
 import { SITE_NAME } from '@/lib/utils';
 
 // Placeholder profile URLs, carried over from the previous footer.
@@ -11,7 +12,8 @@ const SOCIAL_LINKS = [
 export const Footer = () => {
   return (
     <footer className="mx-auto mt-32 w-full max-w-3xl px-6 pb-12">
-      <div className="flex flex-wrap items-baseline justify-between gap-4 border-t border-rule pt-6 text-xs uppercase tracking-[0.18em] text-muted-foreground">
+      <CarvedRule end="loop" className="mb-6" />
+      <div className="flex flex-wrap items-baseline justify-between gap-4 text-xs uppercase tracking-[0.18em] text-muted-foreground">
         <span>
           © {new Date().getFullYear()} {SITE_NAME}
         </span>

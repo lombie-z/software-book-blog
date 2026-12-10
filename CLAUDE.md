@@ -66,6 +66,7 @@ components/
     nav/footer.tsx                    # Footer with links
   ui/
     signature.tsx                     # Traced handwritten signature SVG with wipe-in
+    carved-rule.tsx                   # Carved line across the page (under a post's byline, above the footer), the hero's side lines laid flat
     button.tsx, breakpoint-indicator.tsx
   mdx-components.tsx                  # MDX renderers (code blocks, blockquotes, mermaid, video)
   mermaid-renderer.tsx                # Client-side mermaid rendering
