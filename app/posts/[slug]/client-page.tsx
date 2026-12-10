@@ -11,6 +11,7 @@ import { components } from '@/components/mdx-components';
 import ErrorBoundary from '@/components/error-boundary';
 import { sectionId } from '@/components/blocks/post-index';
 import { ConceptFrame, LIFT, RoleIcon } from '@/components/blocks/concept-frame';
+import { CarvedRule } from '@/components/ui/carved-rule';
 import { cn } from '@/lib/utils';
 import { AVATARS, useFirstName } from '@/components/blocks/thought-phone';
 
@@ -155,7 +156,7 @@ export default function PostClientPage(props: ClientPostProps) {
             </div>
           )}
 
-          <div className='mt-8 flex flex-wrap items-center justify-between gap-4 border-b border-rule pb-6'>
+          <div className='mt-8 flex flex-wrap items-center justify-between gap-4'>
             {isAi ? (
               <Byline
                 avatar={AVATARS.aisaac}
@@ -177,6 +178,7 @@ export default function PostClientPage(props: ClientPostProps) {
             )}
             {share}
           </div>
+          <CarvedRule end='flick' overhang className='mt-6' />
 
           {isSite && post.siteUrl && (
             <div className='mt-6 flex flex-wrap items-center gap-3'>
